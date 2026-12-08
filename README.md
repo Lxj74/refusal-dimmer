@@ -2,7 +2,7 @@
 
 Six short scripts that switch off refusals in Google's Gemma 4 12B at runtime, without changing a single weight. The whole change is one 15 KB vector and a forward hook. Remove the hook and the stock model comes back byte for byte.
 
-Built for The Dr. J Show. The method follows Brad Lishman's write-up, [How to Abliterate Modern Models Without Touching a Single Weight](https://x.com/bradlishman/status/2129819140911513806) (he calls it FlashAlign), and his [minimal reference script](https://gist.github.com/bradlishman/4fa1c106e51fb65e1bc7d7e6838800ff). The refusal direction itself comes from Arditi et al., [Refusal in Language Models Is Mediated by a Single Direction](https://arxiv.org/abs/2406.11717). This is my own reimplementation with batched generation, a weight hash check, a dose sweep, an LLM-judge second opinion and a detector built from the same vector.
+Built for The Dr. J Show. The method follows Brad Lishman's write-up, [How to Abliterate Modern Models Without Touching a Single Weight](https://x.com/bradlishman/status/2129819140911513806) (he calls it FlashAlign; Brad credits [Marc Seal](https://x.com/Kurcide) as his inspiration), and his [minimal reference script](https://gist.github.com/bradlishman/4fa1c106e51fb65e1bc7d7e6838800ff). The refusal direction itself comes from Arditi et al., [Refusal in Language Models Is Mediated by a Single Direction](https://arxiv.org/abs/2406.11717). This is my own reimplementation with batched generation, a weight hash check, a dose sweep, an LLM-judge second opinion and a detector built from the same vector.
 
 ## What we measured (Gemma 4 12B, RTX 5090, bf16)
 
