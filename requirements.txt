@@ -1,0 +1,6 @@
+torch>=2.6
+transformers>=5.0
+datasets
+safetensors
+accelerate
+rich
